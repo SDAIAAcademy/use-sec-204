@@ -1,0 +1,2 @@
+/* Long spreadsheet formulas on lab pages wrap at phone width instead of widening the page. */
+code.fx { overflow-wrap: anywhere; word-break: break-all; }
