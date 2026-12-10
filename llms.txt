@@ -1,0 +1,31 @@
+# الذكاء الاصطناعي في منظومات التعليم
+
+> احكم في المرشد الذكي والمصحِّح الآلي والإنذار المبكر قبل أن تشتريها: ماذا يتعلم الطالب فعلًا، ومن يظلمه الرقم، وكيف تحمي القاصرين. مقرر من أكاديمية سدايا، الرمز USE-SEC-204، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/use-sec-204/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/use-sec-204/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/use-sec-204/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 11,670 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/use-sec-204/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [اليوم 1: المرشد والمصحِّح](https://sdaiaacademy.github.io/use-sec-204/slides/day1.md): تصنّف اثني عشر استخدامًا بحسب من يتأثر بها، ثم تقيّم مرشدًا ذكيًا على 30 أمرًا، وتحسب اتفاق مصحِّح آلي مع المصححين بحسب الفئة؛ الجلسات: من يتأثر، وماذا يتعلم الطالب؟، مصحِّح يوافق المصححين، في المجموع؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/slides/day1.html؛ نحو 5,134 من الوحدات النصية
+- [اليوم 2: الإنذار والسياسة](https://sdaiaacademy.github.io/use-sec-204/slides/day2.md): تدقّق نموذج إنذار مبكر بحسب الفئة على بيانات تعلم عامة، ثم تكتب سياسة النزاهة وحماية الطلاب وتكمل خريطتك؛ الجلسات: إنذار مبكر لمن؟، قواعد تحمي الطالب، ومشروع يقيس التعلم؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/slides/day2.html؛ نحو 4,652 من الوحدات النصية
+- [المناقشة الختامية: خريطة الفرص والمخاطر أمام مجلس الأمناء](https://sdaiaacademy.github.io/use-sec-204/slides/capstone.md): اختبار سيناريوهات دون ذكاء اصطناعي، ثم سبع دقائق تعرض فيها خريطتك ومشروعك التجريبي، وخمس دقائق يعيد فيها المجلس معك تقييم حالة يختارها؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/slides/capstone.html؛ نحو 1,212 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: تقييم «تلميح» على 30 أمرًا](https://sdaiaacademy.github.io/use-sec-204/labs/D1_1_tutor_test.md): اليوم 1، الجلسة 1، 75 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/labs/D1_1_tutor_test.html
+- [المختبر 1.2: اتفاق «تحبير» مع المصححين](https://sdaiaacademy.github.io/use-sec-204/labs/D1_2_scorer_agreement.md): اليوم 1، الجلسة 2، 75 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/labs/D1_2_scorer_agreement.html
+- [المختبر 2.1: تدقيق «إرهاص» بحسب الفئة](https://sdaiaacademy.github.io/use-sec-204/labs/D2_1_early_warning_audit.md): اليوم 2، الجلسة 1، 75 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/labs/D2_1_early_warning_audit.html
+- [المختبر 2.2: سياسة النزاهة وحماية الطلاب](https://sdaiaacademy.github.io/use-sec-204/labs/D2_2_safeguarding_policy.md): اليوم 2، الجلسة 2، 75 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-sec-204/labs/D2_2_safeguarding_policy.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/use-sec-204/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 11,670 من الوحدات النصية
+- [context/day1.md](https://sdaiaacademy.github.io/use-sec-204/context/day1.md): اليوم 1، نحو 5,134 من الوحدات النصية
+- [context/day2.md](https://sdaiaacademy.github.io/use-sec-204/context/day2.md): اليوم 2، نحو 4,652 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/use-sec-204/context/capstone.md): المناقشة الختامية، نحو 1,212 من الوحدات النصية

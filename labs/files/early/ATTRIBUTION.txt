@@ -1,0 +1,10 @@
+مصدر بيانات المختبر 2.1
+
+Kuzilek J., Hlosta M., Zdrahal Z. (2017). Open University Learning Analytics dataset. Scientific Data 4, 170171.
+https://doi.org/10.1038/sdata.2017.171
+المجموعة في مستودع UCI: https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset
+الرخصة: Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+ما غيّره المقرر: اختار طلاب فصول 2014J الذين بقوا مسجلين حتى اليوم 28، وحسب منهم مدخلات اليوم 28، ودرّب نموذجًا
+لوجستيًا على فصول 2013 وأضاف درجته، ووضع أرقام صفوف جديدة، وحذف رقم الطالب ومنطقته. الملف المشتق مرخّص بالرخصة نفسها.
+السكربت: labs/_tools/build_irhas.py.
